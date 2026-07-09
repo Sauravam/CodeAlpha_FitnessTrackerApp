@@ -61,6 +61,6 @@ To run this app locally on your machine, ensure you have Flutter installed.
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshot1.jpng" alt="First Screenshot" width="45%" />
-  <img src="assets/screenshot2.jpng" alt="Second Screenshot" width="45%" />
+  <img src="assets/screenshot1.jpeg" alt="First Screenshot" width="45%" />
+  <img src="assets/screenshot2.jpeg" alt="Second Screenshot" width="45%" />
 </p>
