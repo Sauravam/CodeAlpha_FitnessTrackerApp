@@ -1,10 +1,10 @@
-# Fitness Tracker App 🏃‍♂️💪
+# Fitness Tracker App 🏃‍♂️
 
-A beautiful, simple, and clean fitness tracking application built with Flutter. This app allows users to seamlessly log their daily physical activities, monitor calories burned, and track active workout time over a span of days. 
+A simple and clean fitness tracking application built with Flutter. This app allows users to seamlessly log their daily physical activities, monitor calories burned, and track active workout time over a span of days.
 
 With a focus on privacy and simplicity, all user data is stored entirely offline on the device using SQLite.
 
-## ✨ Features
+## Features
 
 - **Dashboard Summary:** Get an immediate glance at today's total calories burned and active duration.
 - **Weekly Activity Chart:** A sleek, interactive bar chart that visualizes your calorie expenditure over the last 7 days.
@@ -14,15 +14,15 @@ With a focus on privacy and simplicity, all user data is stored entirely offline
 - **Offline First:** 100% offline functionality. Your data never leaves your device!
 - **Modern UI:** Built with Material 3 and an elegant Dark Theme for a premium look and feel.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
-- **Framework:** [Flutter](https://flutter.dev/) (Dart)
+- **Framework:** `Flutter` (Dart)
 - **State Management:** `provider`
 - **Local Storage:** `sqflite` & `path_provider`
 - **Data Visualization:** `fl_chart`
 - **Date Formatting:** `intl`
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 lib/
@@ -39,7 +39,7 @@ lib/
 └── main.dart                     # App entry point and theme configuration
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 To run this app locally on your machine, ensure you have Flutter installed.
 
@@ -58,10 +58,9 @@ To run this app locally on your machine, ensure you have Flutter installed.
    flutter run
    ```
 
-## 🤝 Contributing
+## Screenshots
 
-Contributions are welcome! If you'd like to add new features such as steps tracking, multi-language support, or Firebase synchronization, feel free to open a pull request or an issue.
-
-## 📝 License
-
-This project is licensed under the MIT License.
+<p align="center">
+  <img src="assets/screenshot1.jpng" alt="First Screenshot" width="45%" />
+  <img src="assets/screenshot2.jpng" alt="Second Screenshot" width="45%" />
+</p>
